@@ -8,6 +8,6 @@
   "ffitem_api": "https://fx-items.onrender.com",
   "pinterest_api": "https://fxspinterestapi.vercel.app",
   "aniimg": "https://aniimg-api.vercel.app",
-  "downloader": "https://fxs-media-downloader.vercel.app"
+  "downloader": "https://vdl-linklet.vercel.app"
 }
 
